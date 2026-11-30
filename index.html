@@ -1,0 +1,265 @@
+<!Doctype html>
+<html>
+<!-- index.html -->
+
+<head>
+  <title>Second Class</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6fa;
+      margin: 0;
+      padding: 0;
+      color: #222;
+    }
+    header {
+      background: #2d3e50;
+      color: #fff;
+      padding: 20px 0 10px 0;
+      text-align: center;
+      margin-bottom: 0;
+    }
+    nav {
+      background: #4a5a6a;
+      padding: 10px 0;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+    h2, h1 {
+      color: #2d3e50;
+    }
+    ol, ul {
+      margin-left: 30px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      background: #f9f9f9;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px 8px;
+      text-align: left;
+    }
+    th {
+      background: #e3e8ee;
+    }
+    form, textarea, select {
+      display: block;
+      margin: 18px 0;
+      width: 100%;
+      max-width: 400px;
+    }
+    label {
+      margin-top: 10px;
+      display: block;
+      font-weight: 500;
+    }
+    input, select, textarea {
+      padding: 7px;
+      border-radius: 4px;
+      border: 1px solid #bbb;
+      margin-top: 4px;
+      margin-bottom: 12px;
+      font-size: 1em;
+    }
+    button {
+      background: #2d3e50;
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1em;
+    }
+    button:hover {
+      background: #4a5a6a;
+    }
+    footer {
+      background: #2d3e50;
+      color: #fff;
+      text-align: center;
+      padding: 12px 0;
+      margin-top: 40px;
+      border-radius: 0 0 8px 8px;
+    }
+    img {
+      display: block;
+      margin: 18px 0;
+      border-radius: 8px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    }
+    audio {
+      margin: 10px 0 20px 0;
+      width: 100%;
+      max-width: 400px;
+    }
+    .about-section {
+      background: #e3e8ee;
+      padding: 18px 20px;
+      border-radius: 6px;
+      margin: 20px 0;
+    }
+    .copyright {
+      color: #888;
+      font-size: 0.95em;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Website</h1>
+  </header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="about.html">About Page</a>
+  </nav>
+  <main>
+    <section id="home">
+      <h2>Home Page Heading</h2>
+      <p>Home Paragraph</p>
+      <img src="picture.jpeg" width="200px" height="200px" alt="Profile Picture" />
+      <audio controls>
+        <source src="music.mp3">
+        Your browser does not support the audio element.
+      </audio>
+
+      <ol>
+        <li>Open a code editor</li>
+        <li>Write HTML</li>
+        <li>Save as index.html</li>
+      </ol>
+      <ul>
+        <li>HTML</li>
+        <li>Programming in C</li>
+        <li>Mathematics</li>
+      </ul>
+      <a href="#about">Go to About</a>
+    </section>
+    <section id="about" class="about-section">
+      <h2>About Me</h2>
+      <p>About Sage</p>
+      <p>I'm Sage — an entrepreneur, digital creator, and aspiring software developer with a builder's attitude and a mindset rooted in self-mastery.</p>
+      <p>I'm passionate about personal growth, technology, creativity, faith, and the pursuit of meaningful impact.</p>
+      <p>Through Building Sage, I explore ideas, challenge perspectives, document my growth, and share conversations that inspire people to think differently and become better versions of themselves.</p>
+      <p>I believe in learning continuously, building intentionally, and adapting relentlessly.</p>
+      <p>My vision is bigger than personal success. I want to create solutions, build valuable products, empower others, and establish something that outlives me.</p>
+      <p>My philosophy is simple: Learn. Build. Thrive.</p>
+    </section>
+
+    <form action="#" method="post">
+      <label for="fullname">Full name:</label>
+      <input type="text" id="fullname" name="fullname">
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password">
+      <label for="dob">Date of birth:</label>
+      <input type="date" id="dob" name="dob">
+      <button type="submit">Register</button>
+    </form>
+
+    <label for="message">Your message:</label>
+    <textarea id="message" name="message" rows="5" cols="35" placeholder="Type your message here"></textarea>
+    <label for="department">Choose a department:</label>
+    <select id="department" name="department">
+      <option value="">Select one</option>
+      <option value="software">Software Engineering</option>
+      <option value="computer-science">Computer Science</option>
+      <option value="cyber-security">Cyber Security</option>
+    </select>
+
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Matric Number</th>
+      </tr>
+      <tr>
+        <td>Ohakim Chinagozim Daniel</td>
+        <td>Software Engineering</td>
+        <td>26/0115</td>
+      </tr>
+      <tr>
+        <td>Ojumoola Ibukunoluwa</td>
+        <td>Software Engineering</td>
+        <td>26/0721</td>
+      </tr>
+      <tr>
+        <td>Ojiaku David Ikenne</td>
+        <td>Software Engineering</td>
+        <td>26/0241</td>
+      </tr>
+      <tr>
+        <td>Ojo Joshua Oluwadarasimi</td>
+        <td>Software Engineering</td>
+        <td>26/0325</td>
+      </tr>
+      <tr>
+        <td>Okechukwu Onyedikachi Michael</td>
+        <td>Software Engineering</td>
+        <td>26/0757</td>
+      </tr>
+      <tr>
+        <td>Ohue-Eromonsele Anita</td>
+        <td>Software Engineering</td>
+        <td>26/1053</td>
+      </tr>
+      <tr>
+        <td>Onochie Ebubechukwu Emmanuel</td>
+        <td>Software Engineering</td>
+        <td>26/0101</td>
+      </tr>
+      <tr>
+        <td>Ogunride Enoch Oluwadarasimi</td>
+        <td>Software Engineering</td>
+        <td>26/0600</td>
+      </tr>
+      <tr>
+        <td>Ojulari Olatunbosun Abdullahi</td>
+        <td>Software Engineering</td>
+        <td>26/1120</td>
+      </tr>
+      <tr>
+        <td>Ojiekwe-Agodi Uzochukwu</td>
+        <td>Software Engineering</td>
+        <td>26/2406</td>
+      </tr>
+    </table>
+
+    <article>
+      <h2>About HTML</h2>
+      <p>HTML structures webpages.</p>
+    </article>
+
+    <div class="copyright">
+      <p>Copyright: &copy;</p>
+      <p>5 &lt; 10: Less than</p>
+      <p>10 &gt; 5: Greater than</p>
+      <p>Tom &amp; Jerry: Ampersand</p>
+      <p>Registered mark: &reg;</p>
+    </div>
+  </main>
+  <footer>
+    <p>Copyright information</p>
+  </footer>
+</body>
+
+</html>

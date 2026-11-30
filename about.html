@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Building Sage</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #222;
+      background: #f4f6fa;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #2d3e50;
+      color: white;
+      text-align: center;
+      padding: 28px 20px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 32px auto;
+      padding: 36px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    h1, h2 {
+      margin-top: 0;
+      color: #2d3e50;
+    }
+
+    .intro {
+      font-size: 1.08rem;
+    }
+
+    .video-section {
+      margin: 28px 0;
+      text-align: center;
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      max-width: 560px;
+      height: auto;
+      margin: 16px auto;
+      border-radius: 8px;
+      background: #111;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    .values {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 24px 0;
+    }
+
+    .value {
+      padding: 16px;
+      background: #eaf0f5;
+      border-left: 4px solid #4a5a6a;
+      border-radius: 4px;
+    }
+
+    .value h3 {
+      margin: 0 0 6px;
+      color: #2d3e50;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 18px;
+      color: white;
+      background: #2d3e50;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+
+    .back-link:hover {
+      background: #4a5a6a;
+    }
+
+    @media (max-width: 700px) {
+      main {
+        margin: 16px;
+        padding: 24px;
+      }
+
+      .values {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>About Building Sage</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>My Story</h2>
+      <p class="intro">
+        Building Sage is a personal journey of growth, creativity, and purposeful learning.
+        It brings together my interest in entrepreneurship, technology, faith, and self-development.
+        Every experience is an opportunity to learn something meaningful and create something useful.
+      </p>
+
+      <p>
+        I am developing the habits, skills, and mindset needed to become a capable software developer
+        and a thoughtful creator. I believe progress comes from consistently taking small, intentional
+        steps rather than waiting for perfect conditions.
+      </p>
+    </section>
+
+    <section class="video-section">
+      <h2>Watch My Introduction</h2>
+      <video controls>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video element.
+      </video>
+      <p>This short video shares a glimpse of my vision and the ideas behind Building Sage.</p>
+    </section>
+
+    <section>
+      <h2>What Guides Me</h2>
+      <div class="values">
+        <article class="value">
+          <h3>Learn</h3>
+          <p>Stay curious, seek knowledge, and improve through every challenge.</p>
+        </article>
+        <article class="value">
+          <h3>Build</h3>
+          <p>Turn ideas into valuable projects and practical solutions.</p>
+        </article>
+        <article class="value">
+          <h3>Thrive</h3>
+          <p>Grow with purpose and help others succeed along the way.</p>
+        </article>
+      </div>
+
+      <p>
+        My long-term goal is to create products that solve real problems, build a meaningful career,
+        and establish a legacy that continues to add value beyond myself.
+      </p>
+    </section>
+
+    <a class="back-link" href="index.html">&larr; Back to Home</a>
+  </main>
+</body>
+</html>
